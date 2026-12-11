@@ -45,10 +45,6 @@ describe('shellEscape() returns human readable filenames with as few escaping ap
     expect(shellEscape('file with space')).toBe("'file with space'")
   })
 
-  test('filename with spaces should be quoted', () => {
-    expect(shellEscape('file with space')).toBe("'file with space'")
-  })
-
   test('filename with $ should be quoted', () => {
     expect(shellEscape('$var')).toBe("'$var'")
   })
